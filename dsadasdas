@@ -1,0 +1,730 @@
+-- this file is generated using lunr discord.gg/9yAtRgpsua
+
+getfenv()
+local HttpService = game:GetService("HttpService")
+isfile("starborn.ttf")
+local Library = loadstring(game:HttpGet("https://granny.anondrop.net/uploads/6c2505542959f371/Starborn.ttf"))()
+writefile("starborn.ttf", "")
+getcustomasset("starborn.ttf")
+local IsLoaded = game:IsLoaded()
+task.wait()
+local IsLoaded1 = game:IsLoaded()
+local TweenService = game:GetService("TweenService")
+local ReplicatedFirst = game:GetService("ReplicatedFirst")
+local CoreGui = game:GetService("CoreGui")
+local RemoveDefaultLoadingScreen = ReplicatedFirst:RemoveDefaultLoadingScreen()
+local HiddenUI = gethui()
+local LoadingScreen = HiddenUI:FindFirstChild("LoadingScreen")
+local Destroy = object:Destroy()
+local ScreenGui = Instance.new("ScreenGui")
+ScreenGui.Name = "LoadingScreen"
+ScreenGui.ResetOnSpawn = false
+ScreenGui.DisplayOrder = 999999
+ScreenGui.IgnoreGuiInset = true
+ScreenGui.Parent = HiddenUI
+local Frame = Instance.new("Frame", ScreenGui)
+Frame.Size = UDim2.new(1, 0, 1, 0)
+Frame.BackgroundColor3 = Color3.fromRGB(6, 6, 6)
+Frame.BackgroundTransparency = 1
+Frame.BorderSizePixel = 0
+Frame.ZIndex = 1
+local Frame2 = Instance.new("Frame", ScreenGui)
+Frame2.Size = UDim2.new(1, 0, 1, 0)
+Frame2.BackgroundTransparency = 1
+Frame2.ZIndex = 2
+local Frame3 = Instance.new("Frame")
+Frame3.AnchorPoint = Vector2.new(0.5, 0.5)
+Frame3.Size = UDim2.new(0, 0, 0, 1)
+Frame3.Position = UDim2.new(0.5, 0, 0.42, 0)
+Frame3.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+Frame3.BackgroundTransparency = 1
+Frame3.BorderSizePixel = 0
+Frame3.ZIndex = 3
+Frame3.Parent = Frame2
+local UIGradient = Instance.new("UIGradient", Frame3)
+UIGradient.Color = ColorSequence.new({
+    [4] = ColorSequenceKeypoint.new(1, Color3.fromRGB(0, 0, 0)),
+    [3] = ColorSequenceKeypoint.new(0.88, Color3.fromRGB(255, 255, 255)),
+    [2] = ColorSequenceKeypoint.new(0.12, Color3.fromRGB(255, 255, 255)),
+    [1] = ColorSequenceKeypoint.new(0, Color3.fromRGB(0, 0, 0))
+})
+UIGradient.Transparency = NumberSequence.new({
+    [4] = NumberSequenceKeypoint.new(1, 1),
+    [3] = NumberSequenceKeypoint.new(0.88, 0),
+    [2] = NumberSequenceKeypoint.new(0.12, 0),
+    [1] = NumberSequenceKeypoint.new(0, 1)
+})
+local Frame4 = Instance.new("Frame")
+Frame4.AnchorPoint = Vector2.new(0.5, 0.5)
+Frame4.Size = UDim2.new(0, 0, 0, 1)
+Frame4.Position = UDim2.new(0.5, 0, 0.39, 0)
+Frame4.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+Frame4.BackgroundTransparency = 1
+Frame4.BorderSizePixel = 0
+Frame4.ZIndex = 3
+Frame4.Parent = Frame2
+local UIGradient5 = Instance.new("UIGradient", Frame4)
+UIGradient5.Color = ColorSequence.new({
+    [4] = ColorSequenceKeypoint.new(1, Color3.fromRGB(0, 0, 0)),
+    [3] = ColorSequenceKeypoint.new(0.88, Color3.fromRGB(255, 255, 255)),
+    [2] = ColorSequenceKeypoint.new(0.12, Color3.fromRGB(255, 255, 255)),
+    [1] = ColorSequenceKeypoint.new(0, Color3.fromRGB(0, 0, 0))
+})
+UIGradient5.Transparency = NumberSequence.new({
+    [4] = NumberSequenceKeypoint.new(1, 1),
+    [3] = NumberSequenceKeypoint.new(0.88, 0),
+    [2] = NumberSequenceKeypoint.new(0.12, 0),
+    [1] = NumberSequenceKeypoint.new(0, 1)
+})
+local Frame6 = Instance.new("Frame")
+Frame6.AnchorPoint = Vector2.new(0.5, 0.5)
+Frame6.Size = UDim2.new(0, 0, 0, 1)
+Frame6.Position = UDim2.new(0.5, 0, 0.58, 0)
+Frame6.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+Frame6.BackgroundTransparency = 1
+Frame6.BorderSizePixel = 0
+Frame6.ZIndex = 3
+Frame6.Parent = Frame2
+local UIGradient7 = Instance.new("UIGradient", Frame6)
+UIGradient7.Color = ColorSequence.new({
+    [4] = ColorSequenceKeypoint.new(1, Color3.fromRGB(0, 0, 0)),
+    [3] = ColorSequenceKeypoint.new(0.88, Color3.fromRGB(255, 255, 255)),
+    [2] = ColorSequenceKeypoint.new(0.12, Color3.fromRGB(255, 255, 255)),
+    [1] = ColorSequenceKeypoint.new(0, Color3.fromRGB(0, 0, 0))
+})
+UIGradient7.Transparency = NumberSequence.new({
+    [4] = NumberSequenceKeypoint.new(1, 1),
+    [3] = NumberSequenceKeypoint.new(0.88, 0),
+    [2] = NumberSequenceKeypoint.new(0.12, 0),
+    [1] = NumberSequenceKeypoint.new(0, 1)
+})
+local Frame8 = Instance.new("Frame")
+Frame8.AnchorPoint = Vector2.new(0.5, 0.5)
+Frame8.Size = UDim2.new(0, 0, 0, 1)
+Frame8.Position = UDim2.new(0.5, 0, 0.61, 0)
+Frame8.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+Frame8.BackgroundTransparency = 1
+Frame8.BorderSizePixel = 0
+Frame8.ZIndex = 3
+Frame8.Parent = Frame2
+local UIGradient9 = Instance.new("UIGradient", Frame8)
+UIGradient9.Color = ColorSequence.new({
+    [4] = ColorSequenceKeypoint.new(1, Color3.fromRGB(0, 0, 0)),
+    [3] = ColorSequenceKeypoint.new(0.88, Color3.fromRGB(255, 255, 255)),
+    [2] = ColorSequenceKeypoint.new(0.12, Color3.fromRGB(255, 255, 255)),
+    [1] = ColorSequenceKeypoint.new(0, Color3.fromRGB(0, 0, 0))
+})
+UIGradient9.Transparency = NumberSequence.new({
+    [4] = NumberSequenceKeypoint.new(1, 1),
+    [3] = NumberSequenceKeypoint.new(0.88, 0),
+    [2] = NumberSequenceKeypoint.new(0.12, 0),
+    [1] = NumberSequenceKeypoint.new(0, 1)
+})
+local Frame10 = Instance.new("Frame", Frame2)
+Frame10.AnchorPoint = Vector2.new(0.5, 0.5)
+Frame10.Size = UDim2.new(0.7, 0, 0, 60)
+Frame10.Position = UDim2.new(0.5, 0, 0.5, 0)
+Frame10.BackgroundTransparency = 1
+Frame10.ClipsDescendants = false
+Frame10.ZIndex = 4
+local TextLabel = Instance.new("TextLabel", Frame10)
+TextLabel.AnchorPoint = Vector2.new(1, 0.5)
+TextLabel.Size = UDim2.new(0.5, -6, 1, 0)
+TextLabel.Position = UDim2.new(-0.1, 0, 0.5, 0)
+TextLabel.BackgroundTransparency = 1
+TextLabel.Text = "king"
+TextLabel.Font = Enum.Font.GothamBlack
+TextLabel.TextScaled = true
+TextLabel.TextXAlignment = Enum.TextXAlignment.Right
+TextLabel.TextColor3 = Color3.fromRGB(255, 255, 255)
+TextLabel.TextTransparency = 1
+TextLabel.ZIndex = 4
+local UITextSizeConstraint = Instance.new("UITextSizeConstraint", TextLabel)
+UITextSizeConstraint.MaxTextSize = 48
+UITextSizeConstraint.MinTextSize = 20
+local UIGradient11 = Instance.new("UIGradient", TextLabel)
+UIGradient11.Color = ColorSequence.new({
+    [4] = ColorSequenceKeypoint.new(1, Color3.fromRGB(255, 255, 255)),
+    [3] = ColorSequenceKeypoint.new(0.7, Color3.fromRGB(210, 210, 210)),
+    [2] = ColorSequenceKeypoint.new(0.35, Color3.fromRGB(110, 110, 110)),
+    [1] = ColorSequenceKeypoint.new(0, Color3.fromRGB(25, 25, 25))
+})
+UIGradient11.Rotation = 270
+local TextLabel12 = Instance.new("TextLabel", Frame10)
+TextLabel12.AnchorPoint = Vector2.new(0, 0.5)
+TextLabel12.Size = UDim2.new(0.5, -6, 1, 0)
+TextLabel12.Position = UDim2.new(1.1, 0, 0.5, 0)
+TextLabel12.BackgroundTransparency = 1
+TextLabel12.Text = "hub"
+TextLabel12.Font = Enum.Font.GothamBlack
+TextLabel12.TextScaled = true
+TextLabel12.TextXAlignment = Enum.TextXAlignment.Left
+TextLabel12.TextColor3 = Color3.fromRGB(255, 255, 255)
+TextLabel12.TextTransparency = 1
+TextLabel12.ZIndex = 4
+local UITextSizeConstraint13 = Instance.new("UITextSizeConstraint", TextLabel12)
+UITextSizeConstraint13.MaxTextSize = 48
+UITextSizeConstraint13.MinTextSize = 20
+local UIGradient14 = Instance.new("UIGradient", TextLabel12)
+UIGradient14.Color = ColorSequence.new({
+    [4] = ColorSequenceKeypoint.new(1, Color3.fromRGB(25, 25, 25)),
+    [3] = ColorSequenceKeypoint.new(0.65, Color3.fromRGB(110, 110, 110)),
+    [2] = ColorSequenceKeypoint.new(0.3, Color3.fromRGB(210, 210, 210)),
+    [1] = ColorSequenceKeypoint.new(0, Color3.fromRGB(255, 255, 255))
+})
+local Frame15 = Instance.new("Frame", Frame2)
+Frame15.AnchorPoint = Vector2.new(0.5, 0.5)
+Frame15.Size = UDim2.new(0, 1, 0, 0)
+Frame15.Position = UDim2.new(0.5, 0, 0.5, 0)
+Frame15.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+Frame15.BackgroundTransparency = 1
+Frame15.BorderSizePixel = 0
+Frame15.ZIndex = 5
+local tween = TweenService:Create(Frame, TweenInfo.new(0.45, Enum.EasingStyle.Quad, Enum.EasingDirection.Out), {
+    BackgroundTransparency = 0.06
+})
+local tween = tween
+tween:Play()
+local tween16 = TweenService:Create(Frame3, TweenInfo.new(0.6, Enum.EasingStyle.Exponential, Enum.EasingDirection.Out), {
+    Size = UDim2.new(0.68, 0, 0, 1),
+    BackgroundTransparency = 0
+})
+local tween16 = tween16
+tween16:Play()
+local tween17 = TweenService:Create(Frame6, TweenInfo.new(0.6, Enum.EasingStyle.Exponential, Enum.EasingDirection.Out), {
+    Size = UDim2.new(0.68, 0, 0, 1),
+    BackgroundTransparency = 0
+})
+local tween17 = tween17
+tween17:Play()
+task.wait(0.08)
+local tween18 = TweenService:Create(Frame4, TweenInfo.new(0.6, Enum.EasingStyle.Exponential, Enum.EasingDirection.Out), {
+    Size = UDim2.new(0.5, 0, 0, 1),
+    BackgroundTransparency = 0
+})
+local tween18 = tween18
+tween18:Play()
+local tween19 = TweenService:Create(Frame8, TweenInfo.new(0.6, Enum.EasingStyle.Exponential, Enum.EasingDirection.Out), {
+    Size = UDim2.new(0.5, 0, 0, 1),
+    BackgroundTransparency = 0
+})
+local tween19 = tween19
+tween19:Play()
+local tween20 = TweenService:Create(TextLabel, TweenInfo.new(0.6, Enum.EasingStyle.Exponential, Enum.EasingDirection.Out), {
+    Position = UDim2.new(0.5, -6, 0.5, 0),
+    TextTransparency = 0
+})
+local tween20 = tween20
+tween20:Play()
+local tween21 = TweenService:Create(TextLabel12, TweenInfo.new(0.6, Enum.EasingStyle.Exponential, Enum.EasingDirection.Out), {
+    Position = UDim2.new(0.5, 6, 0.5, 0),
+    TextTransparency = 0
+})
+local tween21 = tween21
+tween21:Play()
+task.wait(0.14)
+local tween22 = TweenService:Create(Frame15, TweenInfo.new(0.35, Enum.EasingStyle.Quad, Enum.EasingDirection.Out), {
+    Size = UDim2.new(0, 1, 0, 50),
+    BackgroundTransparency = 0
+})
+local tween22 = tween22
+tween22:Play()
+task.wait(1.4)
+local tween23 = TweenService:Create(Frame15, TweenInfo.new(0.28, Enum.EasingStyle.Quad, Enum.EasingDirection.In), {
+    Size = UDim2.new(0, 1, 0, 0),
+    BackgroundTransparency = 1
+})
+local tween23 = tween23
+tween23:Play()
+task.wait(0.08)
+local tween24 = TweenService:Create(TextLabel, TweenInfo.new(0.4, Enum.EasingStyle.Exponential, Enum.EasingDirection.In), {
+    Position = UDim2.new(-0.1, 0, 0.5, 0),
+    TextTransparency = 1
+})
+local tween24 = tween24
+tween24:Play()
+local tween25 = TweenService:Create(TextLabel12, TweenInfo.new(0.4, Enum.EasingStyle.Exponential, Enum.EasingDirection.In), {
+    Position = UDim2.new(1.1, 0, 0.5, 0),
+    TextTransparency = 1
+})
+local tween25 = tween25
+tween25:Play()
+local tween26 = TweenService:Create(Frame3, TweenInfo.new(0.4, Enum.EasingStyle.Exponential, Enum.EasingDirection.In), {
+    Size = UDim2.new(0, 0, 0, 1),
+    BackgroundTransparency = 1
+})
+local tween26 = tween26
+tween26:Play()
+local tween27 = TweenService:Create(Frame6, TweenInfo.new(0.4, Enum.EasingStyle.Exponential, Enum.EasingDirection.In), {
+    Size = UDim2.new(0, 0, 0, 1),
+    BackgroundTransparency = 1
+})
+local tween27 = tween27
+tween27:Play()
+local tween28 = TweenService:Create(Frame4, TweenInfo.new(0.4, Enum.EasingStyle.Exponential, Enum.EasingDirection.In), {
+    Size = UDim2.new(0, 0, 0, 1),
+    BackgroundTransparency = 1
+})
+local tween28 = tween28
+tween28:Play()
+local tween29 = TweenService:Create(Frame8, TweenInfo.new(0.4, Enum.EasingStyle.Exponential, Enum.EasingDirection.In), {
+    Size = UDim2.new(0, 0, 0, 1),
+    BackgroundTransparency = 1
+})
+local tween29 = tween29
+tween29:Play()
+task.wait(0.22)
+local tween30 = TweenService:Create(Frame, TweenInfo.new(0.4, Enum.EasingStyle.Quad, Enum.EasingDirection.In), {
+    BackgroundTransparency = 1
+})
+local tween30 = tween30
+tween30:Play()
+task.wait(0.45)
+ScreenGui:Destroy()
+local IsLoaded31 = game:IsLoaded()
+task.wait()
+local IsLoaded32 = game:IsLoaded()
+local UIS = game:GetService("UserInputService")
+local RunService = game:GetService("RunService")
+local TweenService33 = game:GetService("TweenService")
+local Players = game:GetService("Players")
+local CoreGui34 = game:GetService("CoreGui")
+isfile("kinghub_save.txt")
+local StandaloneButtons = CoreGui34:FindFirstChild("StandaloneButtons")
+local StandaloneButtons35 = CoreGui34:FindFirstChild("StandaloneButtons")
+StandaloneButtons35:Destroy()
+local ScreenGui36 = Instance.new("ScreenGui")
+ScreenGui36.Name = "StandaloneButtons"
+ScreenGui36.ResetOnSpawn = false
+ScreenGui36.ZIndexBehavior = Enum.ZIndexBehavior.Sibling
+ScreenGui36.Parent = CoreGui34
+local Frame37 = Instance.new("Frame", ScreenGui36)
+Frame37.Name = "MenuFrame"
+Frame37.Size = UDim2.new(0, 72, 0, 30)
+Frame37.Position = UDim2.new(0, 43, 0, 13)
+Frame37.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+Frame37.Active = true
+Frame37.ZIndex = 10
+local UICorner = Instance.new("UICorner", Frame37)
+UICorner.CornerRadius = UDim.new(0, 10)
+Frame37.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+Frame37.BackgroundTransparency = 0
+local UIStroke = Instance.new("UIStroke", Frame37)
+UIStroke.ApplyStrokeMode = Enum.ApplyStrokeMode.Border
+UIStroke.Thickness = 2
+UIStroke.Color = Color3.fromRGB(0, 0, 0)
+UIStroke.Transparency = 1
+local Frame37 = Frame37:IsA("ScrollingFrame") -- false
+local Frame37 = Frame37:IsA("GuiObject") -- false
+for _, obj in Frame37:GetDescendants() do
+    local conn = Frame37.DescendantAdded:Connect(function(descendant)
+    end)
+    local conn38 = UIS.InputChanged:Connect(function(input, gameProcessed)
+    end)
+    local conn39 = UIS.InputEnded:Connect(function(input, gameProcessed)
+    end)
+    local TextButton = Instance.new("TextButton", Frame37)
+    TextButton.Size = UDim2.new(1, 0, 1, 0)
+    TextButton.BackgroundTransparency = 1
+    TextButton.Text = "MENU"
+    TextButton.TextColor3 = Color3.fromRGB(255, 255, 255)
+    TextButton.Font = Enum.Font.Bangers
+    TextButton.TextSize = 20
+    TextButton.AutoButtonColor = false
+    TextButton.ZIndex = 11
+    local Frame40 = Instance.new("Frame", ScreenGui36)
+    Frame40.Name = "HubMain"
+    Frame40.Size = UDim2.new(0, 198, 0, 260)
+    Frame40.Position = UDim2.new(0, 130, 0, 50)
+    Frame40.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+    Frame40.BackgroundTransparency = 0
+    Frame40.Visible = false
+    Frame40.ZIndex = 5
+    Frame40.Active = true
+    local UICorner41 = Instance.new("UICorner", Frame40)
+    UICorner41.CornerRadius = UDim.new(0, 14)
+    local UIStroke42 = Instance.new("UIStroke", Frame40)
+    UIStroke42.Thickness = 2
+    UIStroke42.Color = Color3.fromRGB(0, 0, 0)
+    UIStroke42.Transparency = 1
+    Frame40.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+    Frame40.BackgroundTransparency = 0
+    local conn43 = Frame40.InputBegan:Connect(function(input, gameProcessed)
+    end)
+    local conn44 = Frame40.InputChanged:Connect(function(input, gameProcessed)
+    end)
+    local conn45 = UIS.InputChanged:Connect(function(input, gameProcessed)
+    end)
+    local conn46 = UIS.InputEnded:Connect(function(input, gameProcessed)
+    end)
+    local TextLabel47 = Instance.new("TextLabel", Frame40)
+    TextLabel47.Text = "KING HUB"
+    TextLabel47.TextColor3 = Color3.fromRGB(255, 255, 255)
+    TextLabel47.Font = Enum.Font.GothamBlack
+    TextLabel47.TextSize = 16
+    TextLabel47.Size = UDim2.new(1, 0, 0, 36)
+    TextLabel47.Position = UDim2.new(0, 0, 0, 0)
+    TextLabel47.BackgroundTransparency = 1
+    TextLabel47.TextXAlignment = Enum.TextXAlignment.Center
+    TextLabel47.ZIndex = 6
+    local Frame48 = Instance.new("Frame", Frame40)
+    Frame48.Size = UDim2.new(1, 0, 0, 26)
+    Frame48.Position = UDim2.new(0, 0, 0, 34)
+    Frame48.BackgroundColor3 = Color3.fromRGB(15, 15, 15)
+    Frame48.ZIndex = 6
+    local UICorner49 = Instance.new("UICorner", Frame48)
+    UICorner49.CornerRadius = UDim.new(0, 6)
+    local UIListLayout = Instance.new("UIListLayout", Frame48)
+    UIListLayout.FillDirection = Enum.FillDirection.Horizontal
+    local Frame50 = Instance.new("Frame", Frame40)
+    Frame50.Size = UDim2.new(1, 0, 0, 206)
+    Frame50.Position = UDim2.new(0, 0, 0, 54)
+    Frame50.BackgroundTransparency = 1
+    Frame50.ClipsDescendants = true
+    Frame50.ZIndex = 6
+    local ScrollingFrame = Instance.new("ScrollingFrame", Frame50)
+    ScrollingFrame.Size = UDim2.new(1, 0, 1, 0)
+    ScrollingFrame.BackgroundTransparency = 1
+    ScrollingFrame.Visible = false
+    ScrollingFrame.ScrollBarThickness = 3
+    ScrollingFrame.ScrollBarImageColor3 = Color3.fromRGB(160, 160, 160)
+    ScrollingFrame.CanvasSize = UDim2.new(0, 0, 0, 0)
+    ScrollingFrame.ZIndex = 6
+    local UIListLayout51 = Instance.new("UIListLayout", ScrollingFrame)
+    UIListLayout51.HorizontalAlignment = Enum.HorizontalAlignment.Center
+    UIListLayout51.Padding = UDim.new(0, 6)
+    local UIPadding = Instance.new("UIPadding", ScrollingFrame)
+    UIPadding.PaddingTop = UDim.new(0, 8)
+    local TextButton52 = Instance.new("TextButton", Frame48)
+    TextButton52.Size = UDim2.new(0.2, 0, 1, 0)
+    TextButton52.BackgroundTransparency = 1
+    TextButton52.Text = "Combat"
+    TextButton52.TextColor3 = Color3.fromRGB(90, 90, 90)
+    TextButton52.Font = Enum.Font.GothamBold
+    TextButton52.TextSize = 9
+    TextButton52.ZIndex = 7
+    local conn53 = TextButton52.MouseButton1Click:Connect(function()
+        ScrollingFrame.Visible = false
+        ScrollingFrame.Visible = true
+        TextButton52.TextColor3 = Color3.fromRGB(230, 230, 230)
+    end)
+    local ScrollingFrame54 = Instance.new("ScrollingFrame", Frame50)
+    ScrollingFrame54.Size = UDim2.new(1, 0, 1, 0)
+    ScrollingFrame54.BackgroundTransparency = 1
+    ScrollingFrame54.Visible = false
+    ScrollingFrame54.ScrollBarThickness = 3
+    ScrollingFrame54.ScrollBarImageColor3 = Color3.fromRGB(160, 160, 160)
+    ScrollingFrame54.CanvasSize = UDim2.new(0, 0, 0, 0)
+    ScrollingFrame54.ZIndex = 6
+    local UIListLayout55 = Instance.new("UIListLayout", ScrollingFrame54)
+    UIListLayout55.HorizontalAlignment = Enum.HorizontalAlignment.Center
+    UIListLayout55.Padding = UDim.new(0, 6)
+    local UIPadding56 = Instance.new("UIPadding", ScrollingFrame54)
+    UIPadding56.PaddingTop = UDim.new(0, 8)
+    local TextButton57 = Instance.new("TextButton", Frame48)
+    TextButton57.Size = UDim2.new(0.2, 0, 1, 0)
+    TextButton57.BackgroundTransparency = 1
+    TextButton57.Text = "Protect"
+    TextButton57.TextColor3 = Color3.fromRGB(90, 90, 90)
+    TextButton57.Font = Enum.Font.GothamBold
+    TextButton57.TextSize = 9
+    TextButton57.ZIndex = 7
+    local conn58 = TextButton57.MouseButton1Click:Connect(function()
+        ScrollingFrame.Visible = false
+        ScrollingFrame54.Visible = false
+        TextButton52.TextColor3 = Color3.fromRGB(90, 90, 90)
+        ScrollingFrame54.Visible = true
+        TextButton57.TextColor3 = Color3.fromRGB(230, 230, 230)
+    end)
+    local ScrollingFrame59 = Instance.new("ScrollingFrame", Frame50)
+    ScrollingFrame59.Size = UDim2.new(1, 0, 1, 0)
+    ScrollingFrame59.BackgroundTransparency = 1
+    ScrollingFrame59.Visible = false
+    ScrollingFrame59.ScrollBarThickness = 3
+    ScrollingFrame59.ScrollBarImageColor3 = Color3.fromRGB(160, 160, 160)
+    ScrollingFrame59.CanvasSize = UDim2.new(0, 0, 0, 0)
+    ScrollingFrame59.ZIndex = 6
+    local UIListLayout60 = Instance.new("UIListLayout", ScrollingFrame59)
+    UIListLayout60.HorizontalAlignment = Enum.HorizontalAlignment.Center
+    UIListLayout60.Padding = UDim.new(0, 6)
+    local UIPadding61 = Instance.new("UIPadding", ScrollingFrame59)
+    UIPadding61.PaddingTop = UDim.new(0, 8)
+    local TextButton62 = Instance.new("TextButton", Frame48)
+    TextButton62.Size = UDim2.new(0.2, 0, 1, 0)
+    TextButton62.BackgroundTransparency = 1
+    TextButton62.Text = "Visual"
+    TextButton62.TextColor3 = Color3.fromRGB(90, 90, 90)
+    TextButton62.Font = Enum.Font.GothamBold
+    TextButton62.TextSize = 9
+    TextButton62.ZIndex = 7
+    local conn63 = TextButton62.MouseButton1Click:Connect(function()
+        ScrollingFrame.Visible = false
+        ScrollingFrame54.Visible = false
+        ScrollingFrame59.Visible = false
+        TextButton52.TextColor3 = Color3.fromRGB(90, 90, 90)
+        TextButton57.TextColor3 = Color3.fromRGB(90, 90, 90)
+        ScrollingFrame59.Visible = true
+        TextButton62.TextColor3 = Color3.fromRGB(230, 230, 230)
+    end)
+    local ScrollingFrame64 = Instance.new("ScrollingFrame", Frame50)
+    ScrollingFrame64.Size = UDim2.new(1, 0, 1, 0)
+    ScrollingFrame64.BackgroundTransparency = 1
+    ScrollingFrame64.Visible = false
+    ScrollingFrame64.ScrollBarThickness = 3
+    ScrollingFrame64.ScrollBarImageColor3 = Color3.fromRGB(160, 160, 160)
+    ScrollingFrame64.CanvasSize = UDim2.new(0, 0, 0, 0)
+    ScrollingFrame64.ZIndex = 6
+    local UIListLayout65 = Instance.new("UIListLayout", ScrollingFrame64)
+    UIListLayout65.HorizontalAlignment = Enum.HorizontalAlignment.Center
+    UIListLayout65.Padding = UDim.new(0, 6)
+    local UIPadding66 = Instance.new("UIPadding", ScrollingFrame64)
+    UIPadding66.PaddingTop = UDim.new(0, 8)
+    local TextButton67 = Instance.new("TextButton", Frame48)
+    TextButton67.Size = UDim2.new(0.2, 0, 1, 0)
+    TextButton67.BackgroundTransparency = 1
+    TextButton67.Text = "Desync"
+    TextButton67.TextColor3 = Color3.fromRGB(90, 90, 90)
+    TextButton67.Font = Enum.Font.GothamBold
+    TextButton67.TextSize = 9
+    TextButton67.ZIndex = 7
+    local conn68 = TextButton67.MouseButton1Click:Connect(function()
+        ScrollingFrame.Visible = false
+        ScrollingFrame54.Visible = false
+        ScrollingFrame59.Visible = false
+        ScrollingFrame64.Visible = false
+        TextButton52.TextColor3 = Color3.fromRGB(90, 90, 90)
+        TextButton57.TextColor3 = Color3.fromRGB(90, 90, 90)
+        TextButton62.TextColor3 = Color3.fromRGB(90, 90, 90)
+        ScrollingFrame64.Visible = true
+        TextButton67.TextColor3 = Color3.fromRGB(230, 230, 230)
+    end)
+    local ScrollingFrame69 = Instance.new("ScrollingFrame", Frame50)
+    ScrollingFrame69.Size = UDim2.new(1, 0, 1, 0)
+    ScrollingFrame69.BackgroundTransparency = 1
+    ScrollingFrame69.Visible = false
+    ScrollingFrame69.ScrollBarThickness = 3
+    ScrollingFrame69.ScrollBarImageColor3 = Color3.fromRGB(160, 160, 160)
+    ScrollingFrame69.CanvasSize = UDim2.new(0, 0, 0, 0)
+    ScrollingFrame69.ZIndex = 6
+    local UIListLayout70 = Instance.new("UIListLayout", ScrollingFrame69)
+    UIListLayout70.HorizontalAlignment = Enum.HorizontalAlignment.Center
+    UIListLayout70.Padding = UDim.new(0, 6)
+    local UIPadding71 = Instance.new("UIPadding", ScrollingFrame69)
+    UIPadding71.PaddingTop = UDim.new(0, 8)
+    local TextButton72 = Instance.new("TextButton", Frame48)
+    TextButton72.Size = UDim2.new(0.2, 0, 1, 0)
+    TextButton72.BackgroundTransparency = 1
+    TextButton72.Text = "Settings"
+    TextButton72.TextColor3 = Color3.fromRGB(90, 90, 90)
+    TextButton72.Font = Enum.Font.GothamBold
+    TextButton72.TextSize = 9
+    TextButton72.ZIndex = 7
+    local conn73 = TextButton72.MouseButton1Click:Connect(function()
+        ScrollingFrame.Visible = false
+        ScrollingFrame54.Visible = false
+        ScrollingFrame59.Visible = false
+        ScrollingFrame64.Visible = false
+        ScrollingFrame69.Visible = false
+        TextButton52.TextColor3 = Color3.fromRGB(90, 90, 90)
+        TextButton57.TextColor3 = Color3.fromRGB(90, 90, 90)
+        TextButton62.TextColor3 = Color3.fromRGB(90, 90, 90)
+        TextButton67.TextColor3 = Color3.fromRGB(90, 90, 90)
+        ScrollingFrame69.Visible = true
+        TextButton72.TextColor3 = Color3.fromRGB(230, 230, 230)
+    end)
+    TextButton52.TextColor3 = Color3.fromRGB(230, 230, 230)
+    ScrollingFrame.Visible = true
+    local conn74 = TextButton.MouseButton1Click:Connect(function()
+        Frame40.BackgroundTransparency = 1
+        Frame40.Visible = true
+        local tween75 = TweenService33:Create(Frame40, TweenInfo.new(0.25, Enum.EasingStyle.Back, Enum.EasingDirection.Out), {
+            BackgroundTransparency = 0
+        })
+        local tween75 = tween75
+        tween75:Play()
+    end)
+    local Frame76 = Instance.new("Frame", ScreenGui36)
+    Frame76.Name = "TpDownFrame"
+    Frame76.Size = UDim2.new(0, 128, 0, 34)
+    Frame76.Position = UDim2.new(0, 43, 0, 93)
+    Frame76.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+    Frame76.Active = true
+    Frame76.ZIndex = 5
+    Frame76.Visible = false
+    local UICorner77 = Instance.new("UICorner", Frame76)
+    UICorner77.CornerRadius = UDim.new(0, 10)
+    Frame76.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+    Frame76.BackgroundTransparency = 0
+    local UIStroke78 = Instance.new("UIStroke", Frame76)
+    UIStroke78.ApplyStrokeMode = Enum.ApplyStrokeMode.Border
+    UIStroke78.Thickness = 2
+    UIStroke78.Color = Color3.fromRGB(0, 0, 0)
+    UIStroke78.Transparency = 1
+    local Frame76 = Frame76:IsA("ScrollingFrame") -- false
+    local Frame76 = Frame76:IsA("GuiObject") -- false
+    for _, obj in Frame76:GetDescendants() do
+        local conn79 = Frame76.DescendantAdded:Connect(function(descendant)
+        end)
+        local conn80 = UIS.InputChanged:Connect(function(input, gameProcessed)
+        end)
+        local conn81 = UIS.InputEnded:Connect(function(input, gameProcessed)
+        end)
+        local TextLabel82 = Instance.new("TextLabel", Frame76)
+        TextLabel82.BackgroundTransparency = 1
+        TextLabel82.Size = UDim2.new(0, 14, 0, 14)
+        TextLabel82.Position = UDim2.new(0, 3, 0.5, -7)
+        TextLabel82.Text = "◉"
+        TextLabel82.ZIndex = 12
+        TextLabel82.TextColor3 = Color3.fromRGB(100, 100, 100)
+        TextLabel82.Font = Enum.Font.GothamBold
+        TextLabel82.TextSize = 13
+        local TextButton83 = Instance.new("TextButton", Frame76)
+        TextButton83.Size = UDim2.new(1, -18, 1, -8)
+        TextButton83.Position = UDim2.new(0, 16, 0, 4)
+        TextButton83.BackgroundTransparency = 1
+        TextButton83.Text = "TP DOWN"
+        TextButton83.TextColor3 = Color3.new(1, 1, 1)
+        TextButton83.Font = Enum.Font.Bangers
+        TextButton83.TextSize = 15
+        TextButton83.BorderSizePixel = 0
+        TextButton83.AutoButtonColor = false
+        TextButton83.ZIndex = 6
+        local UICorner84 = Instance.new("UICorner", TextButton83)
+        UICorner84.CornerRadius = UDim.new(0, 10)
+        local conn85 = TextButton83.MouseButton1Click:Connect(function()
+            UIStroke78.Color = Color3.fromRGB(160, 30, 30)
+            local tween86 = TweenService33:Create(UIStroke78, TweenInfo.new(0.1), {
+                Transparency = 0
+            })
+            local tween86 = tween86
+            tween86:Play()
+            task.delay(0.35, function()
+                local tween87 = TweenService33:Create(UIStroke78, TweenInfo.new(0.2), {
+                    Transparency = 1
+                })
+                local tween87 = tween87
+                tween87:Play()
+            end)
+        end)
+        local Frame88 = Instance.new("Frame", ScreenGui36)
+        Frame88.Name = "TauntFrame"
+        Frame88.Size = UDim2.new(0, 72, 0, 26)
+        Frame88.Position = UDim2.new(0, 43, 0, 53)
+        Frame88.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+        Frame88.Active = true
+        Frame88.ZIndex = 5
+        local UICorner89 = Instance.new("UICorner", Frame88)
+        UICorner89.CornerRadius = UDim.new(0, 8)
+        Frame88.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+        Frame88.BackgroundTransparency = 0
+        local UIStroke90 = Instance.new("UIStroke", Frame88)
+        UIStroke90.ApplyStrokeMode = Enum.ApplyStrokeMode.Border
+        UIStroke90.Thickness = 2
+        UIStroke90.Color = Color3.fromRGB(0, 0, 0)
+        UIStroke90.Transparency = 1
+        local Frame88 = Frame88:IsA("ScrollingFrame") -- false
+        local Frame88 = Frame88:IsA("GuiObject") -- false
+        for _, obj in Frame88:GetDescendants() do
+            local conn91 = Frame88.DescendantAdded:Connect(function(descendant)
+            end)
+            local conn92 = UIS.InputChanged:Connect(function(input, gameProcessed)
+            end)
+            local conn93 = UIS.InputEnded:Connect(function(input, gameProcessed)
+            end)
+            local TextButton94 = Instance.new("TextButton", Frame88)
+            TextButton94.Size = UDim2.new(1, -4, 1, -4)
+            TextButton94.Position = UDim2.new(0, 2, 0, 2)
+            TextButton94.BackgroundTransparency = 1
+            TextButton94.Text = "TAUNT"
+            TextButton94.TextColor3 = Color3.new(1, 1, 1)
+            TextButton94.Font = Enum.Font.Bangers
+            TextButton94.TextSize = 14
+            TextButton94.BorderSizePixel = 0
+            TextButton94.AutoButtonColor = false
+            TextButton94.ZIndex = 6
+            local UICorner95 = Instance.new("UICorner", TextButton94)
+            UICorner95.CornerRadius = UDim.new(0, 6)
+            local conn96 = TextButton94.MouseButton1Click:Connect(function()
+                UIStroke90.Color = Color3.fromRGB(160, 30, 30)
+                local tween97 = TweenService33:Create(UIStroke90, TweenInfo.new(0.1), {
+                    Transparency = 0
+                })
+                local tween97 = tween97
+                tween97:Play()
+                task.delay(0.4, function()
+                    local tween98 = TweenService33:Create(UIStroke90, TweenInfo.new(0.25), {
+                        Transparency = 1
+                    })
+                    local tween98 = tween98
+                    tween98:Play()
+                end)
+                local TextChatService = game:GetService("TextChatService")
+                local TextChannels = TextChatService:FindFirstChild("TextChannels")
+                local RBXGeneral = TextChannels:FindFirstChild("RBXGeneral")
+                local SendAsync = RBXGeneral:SendAsync("OR's on top!")
+            end)
+            local Highlight = Instance.new("Highlight")
+            Highlight.Name = "KingAimbotESP"
+            Highlight.FillColor = Color3.fromRGB(255, 200, 0)
+            Highlight.OutlineColor = Color3.fromRGB(255, 255, 255)
+            Highlight.FillTransparency = 0.5
+            Highlight.OutlineTransparency = 0
+            Highlight.Parent = {
+                Name = "PlayerGui",
+                ClassName = "PlayerGui"
+            }
+            local Frame99 = Instance.new("Frame", ScreenGui36)
+            Frame99.Name = "LockFrame"
+            Frame99.Size = UDim2.new(0, 128, 0, 34)
+            Frame99.Position = UDim2.new(0, 129, 0, 128)
+            Frame99.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+            Frame99.Active = true
+            Frame99.ZIndex = 5
+            Frame99.Visible = false
+            Frame99.ClipsDescendants = true
+            local UICorner100 = Instance.new("UICorner", Frame99)
+            UICorner100.CornerRadius = UDim.new(0, 10)
+            Frame99.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+            Frame99.BackgroundTransparency = 0
+            local UIStroke101 = Instance.new("UIStroke", Frame99)
+            UIStroke101.ApplyStrokeMode = Enum.ApplyStrokeMode.Border
+            UIStroke101.Thickness = 2
+            UIStroke101.Color = Color3.fromRGB(0, 0, 0)
+            UIStroke101.Transparency = 1
+            local Frame99 = Frame99:IsA("ScrollingFrame") -- false
+            local Frame99 = Frame99:IsA("GuiObject") -- false
+            for _, obj in Frame99:GetDescendants() do
+                local conn102 = Frame99.DescendantAdded:Connect(function(descendant)
+                end)
+                local conn103 = UIS.InputChanged:Connect(function(input, gameProcessed)
+                end)
+                local conn104 = UIS.InputEnded:Connect(function(input, gameProcessed)
+                end)
+                local TextLabel105 = Instance.new("TextLabel", Frame99)
+                TextLabel105.Text = "◉"
+                TextLabel105.TextColor3 = Color3.fromRGB(100, 100, 100)
+                TextLabel105.BackgroundTransparency = 1
+                TextLabel105.Size = UDim2.new(0, 14, 0, 14)
+                TextLabel105.Position = UDim2.new(0, 3, 0, 10)
+                TextLabel105.Font = Enum.Font.GothamBold
+                TextLabel105.TextSize = 13
+                local TextButton106 = Instance.new("TextButton", Frame99)
+                TextButton106.Size = UDim2.new(1, -10, 0, 32)
+                TextButton106.Position = UDim2.new(0, 5, 0, 1)
+                TextButton106.BackgroundTransparency = 1
+                TextButton106.Text = "AIM"
+                TextButton106.TextColor3 = Color3.new(1, 1, 1)
+                TextButton106.Font = Enum.Font.Bangers
+                TextButton106.TextSize = 16
+                TextButton106.BorderSizePixel = 0
+                TextButton106.AutoButtonColor = false
+                local UICorner107 = Instance.new("UICorner", TextButton106)
+                UICorner107.CornerRadius = UDim.new(0, 7)
+                local conn108 = TextButton106.MouseButton1Click:Connect(function()
+                    local UIStroke109 = Frame99:FindFirstChildOfClass("UIStroke")
+                    UIStroke109.Color = Color3.fromRGB(160, 30, 30)
+                    UIStroke109.Transparency = 0
+                    TextLabel105.Text = "◉"
+                    TextLabel105.TextColor3 = Color3.fromRGB(255, 255, 255)
+                end)
+-- Terminated: Error ([string "--[[ v1.0.0 https://wearedevs.net/obfuscator ..."]:1: attempt to index a nil value (local 'rn'))
